@@ -61,8 +61,8 @@ html.g-payments [data-ungate~=payments],html.g-copies [data-ungate~=copies],html
   <details><summary>Where are my apps?</summary><p>Sign in at <a href="https://app.henwayai.com/login">app.henwayai.com/login</a> with the email you used. Your apps are under Apps.</p><p>Built one without an account? It lives at its own link. If you gave us your email, that link is in the email we sent when it was ready.</p></details>
   <details><summary>How do I log in?</summary><p>Use Google, or type your email and tap the button to get a sign-in link. No password needed. If the link doesn't arrive, check spam, then email us.</p></details>
   <details><summary>How do I change my app?</summary><p>Open it and tap Change this app. Say what you want different. You see a preview first, and Undo puts it back.</p></details>
-  <details><summary>What does $9 get me?</summary><p>That app is kept as it is, even if it sits unused, with <span data-live="ai-paid">200</span> AI answers a day instead of <span data-live="ai-free">20</span>, and help from Henway with it. You pay once. There's no subscription.</p></details>
-  <details><summary>Why did an AI button stop working?</summary><p>Each app gets a set number of AI answers a day, shared by everyone who uses it. A photo counts as 2. It resets the next day, or keep the app for $9 to get more.</p></details>
+  <details><summary>What does $9 get me?</summary><p>That app is kept as it is, even if it sits unused, with <span data-live="ai-kept">1,000</span> AI answers a month instead of <span data-live="ai-free">20</span> a day, and help from Henway with it. You pay once. There's no subscription.</p></details>
+  <details><summary>Why did an AI button stop working?</summary><p>Each app gets a set number of AI answers a day, shared by everyone who uses it. A photo counts as 2. It resets the next day, or keep the app for $9 to get more. A kept app that runs out can add 1,500 more for $5.</p></details>
   <details><summary>What happens after 6 months?</summary><p>If an app goes 6 months with nobody opening it or saving anything, its saved data is cleared. The app itself stays. Apps you keep for $9, and apps on a paid plan, are kept as they are.</p></details>
   <details><summary>How do I delete my data?</summary><p>Delete an app from your Apps list and its data goes with it. To erase everything, use <a href="https://app.henwayai.com/privacy/delete">Delete my data</a> or email us.</p></details>
  </div>
@@ -97,7 +97,7 @@ html.g-payments [data-ungate~=payments],html.g-copies [data-ungate~=copies],html
 (function(){if(!window.fetch)return;fetch('https://api.henwayai.com/billing/plans',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d)return;
 function set(k,v){if(v==null)return;document.querySelectorAll('[data-live="'+k+'"]').forEach(function(e){e.textContent=v})}
 if(d.keep_app&&d.keep_app.price)set('keep','$'+d.keep_app.price);
-if(d.app_ai){set('ai-free',d.app_ai.daily_free);set('ai-paid',d.app_ai.daily_paid)}
+if(d.app_ai){set('ai-free',d.app_ai.daily_free);set('ai-paid',d.app_ai.daily_paid);if(d.app_ai.monthly_kept)set('ai-kept',Number(d.app_ai.monthly_kept).toLocaleString('en-US'))}
 if(d.app_payments&&d.app_payments.fee_bps!=null)set('fee',(d.app_payments.fee_bps/100)+'%');
 var s=d.studio_session;if(s){set('studio','$'+s.price);if(s.url)document.querySelectorAll('[data-live-href="studio"]').forEach(function(a){a.href=s.url})}
 (d.plans||[]).forEach(function(p){set('m-'+p.id,'$'+p.monthly_price);set('y-'+p.id,'or $'+p.annual_price.toLocaleString('en-US')+' a year')});
