@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trip Together: our trip, in one place · Henway</title>
-<meta name="description" content="Where we stay, what we do each day, and what it all costs, for the whole family. Everyone opens the same link. Free to try. $9 to keep it, once.">
+<title>Trip Together: your own travel agent · Henway</title>
+<meta name="description" content="Your own travel agent. Where you stay, what you do each day, and what it all costs, in one place. Free to try. $9 to keep it, once.">
 <link rel="canonical" href="https://www.henwayai.com/trip-together">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Henway">
 <meta property="og:url" content="https://www.henwayai.com/trip-together">
-<meta property="og:title" content="Our trip, in one place.">
-<meta property="og:description" content="Where we stay, what we do each day, and what it all costs, for the whole family. Everyone opens the same link. Free to try. $9 to keep it, once.">
-<meta property="og:image" content="https://www.henwayai.com/og/trip-together-v1.jpg">
+<meta property="og:title" content="Your own travel agent.">
+<meta property="og:description" content="Your own travel agent. Where you stay, what you do each day, and what it all costs, in one place. Free to try. $9 to keep it, once.">
+<meta property="og:image" content="https://www.henwayai.com/og/trip-together-v2.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Trip Together: a family trip to Lima, $5,078 for all 4, on a phone.">
+<meta property="og:image:alt" content="Trip Together: your own travel agent. The real app on a phone, showing a trip's total.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Our trip, in one place.">
-<meta name="twitter:description" content="Where we stay, what we do each day, and what it all costs, for the whole family. Everyone opens the same link. Free to try. $9 to keep it, once.">
-<meta name="twitter:image" content="https://www.henwayai.com/og/trip-together-v1.jpg">
-<meta name="twitter:image:alt" content="Trip Together: a family trip to Lima, $5,078 for all 4, on a phone.">
+<meta name="twitter:title" content="Your own travel agent.">
+<meta name="twitter:description" content="Your own travel agent. Where you stay, what you do each day, and what it all costs, in one place. Free to try. $9 to keep it, once.">
+<meta name="twitter:image" content="https://www.henwayai.com/og/trip-together-v2.jpg">
+<meta name="twitter:image:alt" content="Trip Together: your own travel agent. The real app on a phone, showing a trip's total.">
 <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png?v=2">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png?v=2">
 <meta name="theme-color" content="#fbf7ef">
@@ -37,7 +37,7 @@ html.g-payments [data-ungate~=payments],html.g-copies [data-ungate~=copies],html
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Trip Together","applicationCategory":"TravelApplication","operatingSystem":"Web","url":"https://www.henwayai.com/trip-together","description":"Where we stay, what we do each day, and what it all costs, for the whole family. Everyone opens the same link. Free to try. $9 to keep it, once.","publisher":{"@id":"https://www.henwayai.com/#org"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"Free to try"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Trip Together","applicationCategory":"TravelApplication","operatingSystem":"Web","url":"https://www.henwayai.com/trip-together","description":"Your own travel agent. Where you stay, what you do each day, and what it all costs, in one place. Free to try. $9 to keep it, once.","publisher":{"@id":"https://www.henwayai.com/#org"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"Free to try"}}</script>
 
 <link rel="stylesheet" href="/v7/v7.css">
 <style>
@@ -53,41 +53,77 @@ html.g-payments [data-ungate~=payments],html.g-copies [data-ungate~=copies],html
 .tt .alt{display:inline-block;margin-left:14px}
 @media (max-width:820px){.tt .wrap{grid-template-columns:1fr;grid-template-areas:"copy" "phone" "beats"}.tt .phone{margin-top:4px}.tt .lede{margin-bottom:20px}.tt .beats{margin-top:28px}}
 .tt-close .go{max-width:340px;margin:0 auto}
+.tt-close .doors{margin-top:22px}
+.lived .wrap>p.lede{max-width:40ch}
+.reel{list-style:none;padding:0;margin:34px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2.4vw,28px)}
+.reel figure{margin:0}
+.reel .clip{border-radius:18px;overflow:hidden;background:var(--egg);aspect-ratio:9/16}
+.reel video{display:block;width:100%;height:100%;object-fit:cover}
+.reel figcaption{margin-top:10px;font-size:16px;font-weight:800}
+.lived .shot{margin-top:18px}
+@media (max-width:820px){.reel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 24px;margin-left:-24px;margin-right:-24px;padding:0 24px 6px;scrollbar-width:none}.reel::-webkit-scrollbar{display:none}.reel li{flex:0 0 62%;scroll-snap-align:start}}
+/* Trip pricing waits on the app. See TRIP_PRICING_LIVE below. */
+html:not(.trip-pricing) [data-trip-pricing=live],html.trip-pricing [data-trip-pricing=now]{display:none!important}
 </style>
+<script>
+/* TRIP_PRICING_LIVE: the per-trip prices ($9 first trip, $3 each after, $1 per
+   place past 4) and "Pay for the trip, not the year." Turn on (true) the day the
+   app sells trips. Until then the page shows today's live offer: free to try,
+   $9 to keep. Add ?trip-pricing=1 to the URL to preview the new lines. */
+(function(){var TRIP_PRICING_LIVE=false;
+if(TRIP_PRICING_LIVE||/[?&]trip-pricing=1/.test(location.search))document.documentElement.classList.add('trip-pricing')})();
+</script>
 </head>
 <body>
 <main><header class="top"><div class="wrap"><a class="logo" href="/"><img src="/v6/img/logo-black.png" alt="Henway" width="120" height="30"></a><nav aria-label="Main"><a href="/" >Home</a><a href="/apps">Starter apps</a><a href="/method">How it works</a><a href="/get-paid" data-gate="payments">Get paid</a><a href="/pricing">Pricing</a></nav><a class="login" href="https://app.henwayai.com/login">Log in</a><a class="go" href="https://app.henwayai.com/try" data-cta="nav-start">Start free</a></div><nav class="mnav" aria-label="Main, small screens"><a href="/" >Home</a><a href="/apps">Starter apps</a><a href="/method">How it works</a><a href="/get-paid" data-gate="payments">Get paid</a><a href="/pricing">Pricing</a></nav></header>
 <section class="hero tt"><div class="wrap">
  <div style="grid-area:copy">
   <p class="eyebrow">Trip Together</p>
-  <h1 class="h1">Our trip, <em>in one place.</em></h1>
-  <p class="lede">Where we stay, what we do each day, and what it all costs. Everyone opens the same link.</p>
-  <div class="cta"><a class="go" href="https://app.henwayai.com/try?from=x3K3LckbB-tlecdfiJaIS1ET&amp;utm_source=site&amp;utm_medium=premier&amp;utm_campaign=trip-together" data-cta="tt-plan">Plan a trip</a><a class="more alt" href="https://api.henwayai.com/s/x3K3LckbB-tlecdfiJaIS1ET" data-cta="tt-sample">Open the Lima trip</a></div>
+  <h1 class="h1">Your own <em>travel agent.</em></h1>
+  <p class="lede">Where you stay, what you do each day, and what it all costs, in one place. Going with someone? Send them the link.</p>
+  <div class="cta"><a class="go" href="https://app.henwayai.com/try?from=x3K3LckbB-tlecdfiJaIS1ET&amp;utm_source=site&amp;utm_medium=premier&amp;utm_campaign=trip-together" data-soft-tag data-cta="tt-plan">Plan a trip</a><a class="more alt" href="https://api.henwayai.com/s/x3K3LckbB-tlecdfiJaIS1ET" data-cta="tt-sample">Open a sample trip</a></div>
  </div>
   <ul class="beats" style="grid-area:beats">
    <li>Pick a stay. The total moves.</li>
-   <li><span>&#10022;</span> Ask: where could we save $500?</li>
+   <li><span>&#10022;</span> Ask: where could I save $500?</li>
    <li>Tick it off before you go.</li>
   </ul>
  <div style="grid-area:phone">
-  <div class="phone"><div class="scr"><video src="/premier/trip-together-loop-v1.mp4" poster="/premier/trip-together-poster-v1.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Trip Together running: a Lima trip for 4 at $5,078. Picking the Barranco home moves the total to $5,358, then the days and the checklist."></video></div></div>
-  <p class="small live-cap">The real app, a family of 4 in Lima.</p>
+  <div class="phone"><div class="scr"><video src="/premier/trip-together-loop-v2.mp4" poster="/premier/trip-together-poster-v1.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Trip Together running a sample trip to Lima: the total, then picking a stay moves it, then the checklist."></video></div></div>
+  <p class="small live-cap">The real app, running a sample trip to Lima.</p>
  </div>
 </div></section>
 
-<section class="center band"><div class="wrap">
- <h2 class="h2">Pay once. <em>Keep it.</em></h2>
- <div class="price">
+<section class="lived band"><div class="wrap">
+ <h2 class="h2">Built from <em>my own trips.</em></h2>
+ <p class="lede">I travel solo and plan every trip myself, so I built my own travel agent.</p>
+ <ul class="reel">
+  <li><figure><div class="clip"><video data-src="/premier/lisbon-tram-2024-v1.mp4" poster="/premier/lisbon-tram-2024-v1.webp" muted loop playsinline preload="none" aria-label="A yellow tram coming down a narrow Lisbon street"></video></div><figcaption>Lisbon, August 2024</figcaption></figure></li>
+  <li><figure><div class="clip"><video data-src="/premier/porto-douro-2024-v1.mp4" poster="/premier/porto-douro-2024-v1.webp" muted loop playsinline preload="none" aria-label="The Douro river and Porto's red roofs from above"></video></div><figcaption>Porto, August 2024</figcaption></figure></li>
+  <li><figure><div class="clip"><video data-src="/premier/lisbon-avenue-2026-v1.mp4" poster="/premier/lisbon-avenue-2026-v1.webp" muted loop playsinline preload="none" aria-label="A tree-lined Lisbon avenue with patterned stone sidewalks"></video></div><figcaption>Lisbon, June 2026</figcaption></figure></li>
+ </ul>
+ <p class="small shot">Shot by Michael, Henway&rsquo;s founder, on trips he took before Trip Together existed.</p>
+</div></section>
+
+<section class="center"><div class="wrap">
+ <h2 class="h2" data-trip-pricing="now">Pay once. <em>Keep it.</em></h2>
+ <h2 class="h2" data-trip-pricing="live">Pay for the trip, <em>not the year.</em></h2>
+ <div class="price" data-trip-pricing="now">
   <div><strong>Free</strong><span>to try</span></div>
   <div><strong class="hl" data-live="keep">$9</strong><span>to keep it, once</span></div>
  </div>
- <p class="small" style="margin-top:18px">No monthly bill. <a href="/pricing">Pricing</a></p>
+ <div class="price" data-trip-pricing="live">
+  <div><strong class="hl">$9</strong><span>your first trip</span></div>
+  <div><strong>$3</strong><span>each trip after</span></div>
+ </div>
+ <p class="small" style="margin-top:18px"><span data-trip-pricing="live">$1 per place past 4. </span>No monthly bill. <a href="/pricing">Pricing</a></p>
 </div></section>
 
 <section class="closer tt-close"><div class="wrap">
  <h2 class="h2">Made with Henway.</h2>
  <p class="lede" style="margin-left:auto;margin-right:auto">Make your own. Say what you want in one sentence.</p>
- <div class="cta" style="justify-content:center"><a class="go" href="https://app.henwayai.com/try?utm_source=site&amp;utm_medium=premier&amp;utm_campaign=tt-close" data-cta="tt-make">Make yours free</a></div>
+ <div class="cta" style="justify-content:center"><a class="go" href="https://app.henwayai.com/try?utm_source=site&amp;utm_medium=premier&amp;utm_campaign=tt-close" data-soft-tag data-cta="tt-make">Make yours free</a></div>
+ <p class="small doors">Rather have it built for you? <a class="more" href="/studio" data-cta="tt-studio">Have Michael build it</a></p>
 </div></section>
 
 <footer class="foot"><div class="wrap">
@@ -108,6 +144,12 @@ if(d.app_payments&&d.app_payments.fee_bps!=null)set('fee',(d.app_payments.fee_bp
 var s=d.studio_session;if(s){set('studio','$'+s.price);if(s.url)document.querySelectorAll('[data-live-href="studio"]').forEach(function(a){a.href=s.url})}
 (d.plans||[]).forEach(function(p){set('m-'+p.id,'$'+p.monthly_price);set('y-'+p.id,'or $'+p.annual_price.toLocaleString('en-US')+' a year')});
 }).catch(function(){})})();
+</script>
+<script>
+/* The footage loops load only when they scroll near, then play muted. */
+(function(){var v=document.querySelectorAll('video[data-src]');function go(el){if(!el.src){el.src=el.dataset.src}var p=el.play();if(p&&p.catch)p.catch(function(){})}
+if(!('IntersectionObserver' in window)){v.forEach(go);return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)go(e.target);else if(e.target.src)e.target.pause()})},{rootMargin:'200px'});v.forEach(function(el){io.observe(el)})})();
 </script>
 <script src="/track.js" defer></script>
 </body>
