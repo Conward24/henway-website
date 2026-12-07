@@ -8,13 +8,43 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/apps",
+      "destination": "/trip-together",
+      "permanent": true
+    },
+    {
+      "source": "/apps/trip",
+      "destination": "/trip-together",
+      "permanent": true
+    },
+    {
+      "source": "/apps/:slug*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/coaches",
+      "destination": "/studio",
+      "permanent": true
+    },
+    {
+      "source": "/consultants",
+      "destination": "/studio",
+      "permanent": true
+    },
+    {
+      "source": "/which-tool",
+      "destination": "/method",
+      "permanent": true
+    },
+    {
       "source": "/gift",
-      "destination": "/apps",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/sermon",
-      "destination": "/apps",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -24,8 +54,8 @@
     },
     {
       "source": "/examples",
-      "destination": "/apps",
-      "permanent": false
+      "destination": "/",
+      "permanent": true
     },
     {
       "source": "/the-walk",

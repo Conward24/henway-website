@@ -4,20 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Henway pricing: first app free, keep it for $9 once</title>
-<meta name="description" content="Your first app is free, with no card. Keep it for $9, once, with no monthly bill. Or build it with Michael for $150. Monthly plans are for consultants and agencies.">
+<meta name="description" content="Your first app is free, with no card. Keep it for $9, once, with no monthly bill. Or build it with Michael for $150. Trip Together is free to try. Monthly plans are for consultants and agencies.">
 <link rel="canonical" href="https://www.henwayai.com/pricing">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Henway">
 <meta property="og:url" content="https://www.henwayai.com/pricing">
 <meta property="og:title" content="Your first app is free. Keep it for $9, once.">
-<meta property="og:description" content="Your first app is free, with no card. Keep it for $9, once, with no monthly bill. Or build it with Michael for $150. Monthly plans are for consultants and agencies.">
+<meta property="og:description" content="Your first app is free, with no card. Keep it for $9, once, with no monthly bill. Or build it with Michael for $150. Trip Together is free to try. Monthly plans are for consultants and agencies.">
 <meta property="og:image" content="https://www.henwayai.com/og/pricing.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="First app free. $9 to keep.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Your first app is free. Keep it for $9, once.">
-<meta name="twitter:description" content="Your first app is free, with no card. Keep it for $9, once, with no monthly bill. Or build it with Michael for $150. Monthly plans are for consultants and agencies.">
+<meta name="twitter:description" content="Your first app is free, with no card. Keep it for $9, once, with no monthly bill. Or build it with Michael for $150. Trip Together is free to try. Monthly plans are for consultants and agencies.">
 <meta name="twitter:image" content="https://www.henwayai.com/og/pricing.jpg">
 <meta name="twitter:image:alt" content="First app free. $9 to keep.">
 <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png?v=2">
@@ -39,10 +39,17 @@ html.g-payments [data-ungate~=payments],html.g-copies [data-ungate~=copies],html
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.henwayai.com/#org","name":"Henway","url":"https://www.henwayai.com/","logo":"https://www.henwayai.com/icons/apple-touch-icon.png","email":"support@henwayai.com","sameAs":["https://www.instagram.com/henwayai/"],"founder":{"@type":"Person","name":"Michael Conward"}},{"@type":"SoftwareApplication","@id":"https://www.henwayai.com/#app","name":"Henway","applicationCategory":"BusinessApplication","operatingSystem":"Web, iOS, Android (in the browser)","url":"https://www.henwayai.com/","description":"AI app builder for people who aren't technical. Say what's bugging you in plain words and Henway hands back a working app on your phone, ready to share by link.","offers":[{"@type":"Offer","name":"Your first app","price":"0","priceCurrency":"USD","description":"Your first app is free, with no card."},{"@type":"Offer","name":"Keep this app","price":"9","priceCurrency":"USD","description":"$9 once per app, no monthly bill: share it with as many people as you want, your app's own name and icon, 1,000 AI answers a month."},{"@type":"Offer","name":"Build it with Michael (60 min)","price":"150","priceCurrency":"USD","url":"https://www.henwayai.com/pricing","description":"A 60-minute working session. You leave with the app or the plan."}],"publisher":{"@id":"https://www.henwayai.com/#org"}}]}</script>
 
+<script>
+/* TRIP_PRICING_LIVE: same switch as / and /trip-together. Turn on (true) the day
+   the app sells trips. Add ?trip-pricing=1 to the URL to preview the new lines. */
+(function(){var TRIP_PRICING_LIVE=false;
+if(TRIP_PRICING_LIVE||/[?&]trip-pricing=1/.test(location.search))document.documentElement.classList.add('trip-pricing')})();
+</script>
+
 <link rel="stylesheet" href="/v7/v7.css">
 </head>
 <body>
-<main><header class="top"><div class="wrap"><a class="logo" href="/"><img src="/v6/img/logo-black.png" alt="Henway" width="120" height="30"></a><nav aria-label="Main"><a href="/">Home</a><a href="/apps">Starter apps</a><a href="/method">How it works</a><a href="/get-paid" data-gate="payments">Get paid</a><a href="/pricing" aria-current=page>Pricing</a></nav><a class="login" href="https://app.henwayai.com/login">Log in</a><a class="go" href="https://app.henwayai.com/try" data-cta="nav-start">Start free</a></div><nav class="mnav" aria-label="Main, small screens"><a href="/">Home</a><a href="/apps">Starter apps</a><a href="/method">How it works</a><a href="/get-paid" data-gate="payments">Get paid</a><a href="/pricing" aria-current=page>Pricing</a></nav></header>
+<main><header class="top"><div class="wrap"><a class="logo" href="/"><img src="/v6/img/logo-black.png" alt="Henway" width="120" height="30"></a><nav aria-label="Main"><a href="/trip-together">Trip Together</a><a href="/method">Make your own</a><a href="/studio">Custom builds</a><a href="/pricing" aria-current=page>Pricing</a></nav><a class="login" href="https://app.henwayai.com/login">Log in</a><a class="go" href="https://app.henwayai.com/try?from=x3K3LckbB-tlecdfiJaIS1ET&amp;utm_source=site&amp;utm_medium=nav&amp;utm_campaign=trip-together" data-soft-tag data-cta="nav-try">Try it free</a></div><nav class="mnav" aria-label="Main, small screens"><a href="/trip-together">Trip Together</a><a href="/method">Make one</a><a href="/studio">Custom builds</a><a href="/pricing" aria-current=page>Pricing</a></nav></header>
 <section class="hero"><div class="wrap">
  <div>
   <h1 class="h1">Your first app is <em>free.</em></h1>
@@ -56,16 +63,17 @@ html.g-payments [data-ungate~=payments],html.g-copies [data-ungate~=copies],html
 </div></section>
 
 <section class="band"><div class="wrap narrow">
- <p class="quietline" style="margin-top:0"><b style="color:var(--ink)">Rather build it together?</b> An hour with Michael, <span data-live="studio">$150</span>. <a class="more" href="https://book.stripe.com/8x228t78q6I4fiS9L2bo400" data-live-href="studio" data-cta="studio-hour">Book the hour</a></p>
+ <p class="quietline" style="margin-top:0"><b style="color:var(--ink)">Planning a trip?</b> <span data-trip-pricing="now">Trip Together is free to try, and <span data-live="keep">$9</span> keeps it, once.</span><span data-trip-pricing="live">Trip Together has a free preview. Then <span data-live="trip-first">$9</span> your first trip, <span data-live="trip-next">$4</span> each trip after, and <span data-live="trip-place">$1</span> per place past <span data-live="trip-included">4</span>.</span> <a class="more" href="/trip-together">Trip Together</a></p>
+ <p class="quietline"><b style="color:var(--ink)">Rather build it together?</b> An hour with Michael, <span data-live="studio">$150</span>. <a class="more" href="https://book.stripe.com/8x228t78q6I4fiS9L2bo400" data-live-href="studio" data-cta="studio-hour">Book the hour</a></p>
  <p class="quietline" data-gate="payments"><b style="color:var(--ink)">When your app gets paid,</b> Henway keeps <span data-live="fee">5%</span>. No monthly charge. <a class="more" href="/get-paid">Get paid</a></p>
  <p class="quietline"><b style="color:var(--ink)">Need more for a kept app?</b> $5 adds 1,500 AI answers, or 10 more changes. You pay once. They don't expire.</p>
- <p class="quietline"><b style="color:var(--ink)">Consultant or agency?</b> Monthly plans under your own brand. <a class="more" href="/consultants">See plans</a></p>
+ <p class="quietline"><b style="color:var(--ink)">Consultant or agency?</b> Monthly plans under your own brand. <a class="more" href="#plans">See plans</a></p>
 </div></section>
 
 <section><div class="wrap narrow">
  <h2 class="h2">Questions.</h2>
  <div class="qa">
-  <details><summary>Consultant and agency plans</summary>
+  <details id="plans"><summary>Consultant and agency plans</summary>
    <p><b>Founder, <span data-live="m-tier_1">$29</span>/mo</b> (<span data-live="y-tier_1">or $249 a year</span>). 10 builds a month. Save, resume and share sessions.</p>
    <p><b>Consultant, <span data-live="m-tier_2">$139</span>/mo</b> (<span data-live="y-tier_2">or $1,199 a year</span>). 150 discoveries a month. Your brand. A widget for your site.</p>
    <p><b>Agency, <span data-live="m-tier_3">$249</span>/mo</b> (<span data-live="y-tier_3">or $1,999 a year</span>). 5 seats, 600 discoveries, your own domain.</p></details>
@@ -81,9 +89,9 @@ html.g-payments [data-ungate~=payments],html.g-copies [data-ungate~=copies],html
 </div></section>
 
 <footer class="foot"><div class="wrap">
-<div><img src="/v6/img/logo-black.png" alt="Henway" width="112" height="28"><p class="small" style="margin-top:10px">If you can complain to a friend, you can make an app.</p></div>
-<div><b>Product</b><a href="/apps">Starter apps</a><a href="/method">How it works</a><a href="/get-paid" data-gate="payments">Get paid</a><a href="https://app.henwayai.com/shelf" data-gate="copies">Browse the shelf</a><a href="/pricing">Pricing</a><a href="/trust">Trust</a></div>
-<div><b>More</b><a href="/coaches">For coaches</a><a href="/consultants">For consultants</a><a href="/studio">Studio</a><a href="/which-tool">Henway vs AI app builders</a><a href="/dpa">DPA</a></div>
+<div><img src="/v6/img/logo-black.png" alt="Henway" width="112" height="28"><p class="small" style="margin-top:10px">Use one. Make one. Or hand it over.</p></div>
+<div><b>Product</b><a href="/trip-together">Trip Together</a><a href="/method">Make your own</a><a href="/get-paid" data-gate="payments">Get paid</a><a href="https://app.henwayai.com/shelf" data-gate="copies">Browse the shelf</a><a href="/pricing">Pricing</a><a href="/trust">Trust</a></div>
+<div><b>More</b><a href="/studio">Custom builds</a><a href="/dpa">DPA</a></div>
 <div><b>Help</b><a href="/support">Support</a><a href="https://app.henwayai.com/privacy">Privacy</a><a href="https://app.henwayai.com/terms">Terms</a><a href="https://app.henwayai.com/terms#shelf" data-gate="copies">Seller terms</a><a href="https://app.henwayai.com/privacy/delete">Delete my data</a><a href="mailto:support@henwayai.com">Contact</a></div>
 <div class="legal">&copy; 2026 Henway LLC. Patent-pending technology. Product names on this site are trademarks of their owners. Henway is not affiliated with any of them and earns nothing when it recommends one.</div>
 </div></footer></main>
@@ -96,6 +104,7 @@ if(d.keep_app&&d.keep_app.price)set('keep','$'+d.keep_app.price);
 if(d.app_ai){set('ai-free',d.app_ai.daily_free);set('ai-paid',d.app_ai.daily_paid);if(d.app_ai.monthly_kept)set('ai-kept',Number(d.app_ai.monthly_kept).toLocaleString('en-US'))}
 if(d.app_payments&&d.app_payments.fee_bps!=null)set('fee',(d.app_payments.fee_bps/100)+'%');
 var s=d.studio_session;if(s){set('studio','$'+s.price);if(s.url)document.querySelectorAll('[data-live-href="studio"]').forEach(function(a){a.href=s.url})}
+var t=d.trip;if(t&&t.enabled){set('trip-first','$'+t.first);set('trip-next','$'+t.next);set('trip-place','$'+t.place);set('trip-included',t.included)}
 (d.plans||[]).forEach(function(p){set('m-'+p.id,'$'+p.monthly_price);set('y-'+p.id,'or $'+p.annual_price.toLocaleString('en-US')+' a year')});
 }).catch(function(){})})();
 </script>
