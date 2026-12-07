@@ -11,7 +11,7 @@
  */
 (function () {
   var KEY = 'henway_src_site';
-  var FIELDS = ['utm_source', 'utm_medium', 'utm_campaign'];
+  var FIELDS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'];
 
   function remember() {
     try {
@@ -46,7 +46,13 @@
       var a = links[i];
       try {
         var u = new URL(a.href);
-        if (u.searchParams.get('utm_source')) continue;
+        // A link's own tag wins, unless it is marked data-soft-tag: those carry
+        // the site's internal tag only as a fallback, so an ad or bio tag that
+        // brought this visitor survives the click (Trip Together, 2026-12-03).
+        if (u.searchParams.get('utm_source')) {
+          if (!a.hasAttribute('data-soft-tag')) continue;
+          FIELDS.forEach(function (f) { u.searchParams.delete(f); });
+        }
         FIELDS.forEach(function (f) { if (src[f]) u.searchParams.set(f, src[f]); });
         a.href = u.toString();
       } catch (e) { /* a malformed href is not worth throwing over */ }

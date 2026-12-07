@@ -216,3 +216,78 @@ pre,code{white-space:pre-wrap;overflow-wrap:anywhere}
 .plans .tile.k{border:2px solid var(--gold)}
 .plans ul{margin:12px 0 0;padding-left:18px;font-size:16px;line-height:1.7}
 .eyebrow{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--goldt)}
+
+/* ---- Trip Together first (2026-12-07) ---------------------------------------
+   The home leads with the premier app: his real footage as a postcard with the
+   real app resting on its corner. Shared by / and /trip-together. */
+.trip-hero{padding-top:clamp(28px,5vw,64px)}
+.trip-hero .wrap{display:grid;gap:40px;align-items:center}
+.trip-hero .wrap{grid-template-areas:"c" "p" "b";row-gap:28px}
+.trip-hero .c{grid-area:c}.trip-hero .p{grid-area:p}.trip-hero .b{grid-area:b}
+.trip-hero .beats{margin-top:0}
+.trip-hero .h1 em,.tt .h1 em{white-space:nowrap}
+@media(min-width:900px){.trip-hero .wrap{grid-template-columns:1fr 1fr;grid-template-areas:"c p" "b p";column-gap:56px;row-gap:28px}.trip-hero .c{align-self:end}.trip-hero .b{align-self:start}}
+.trip-hero .lede{max-width:30ch}
+.trip-hero .free{margin-top:14px}
+.beats{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:10px;font-size:18px;font-weight:700}
+.beats li span{color:var(--goldt)}
+/* the postcard: footage card + phone resting on its corner */
+.pc{position:relative;width:100%;max-width:520px;margin:0 auto;aspect-ratio:1/1.16}
+.pc .clip{position:absolute;left:0;top:0;width:64%;height:80%;border-radius:22px;overflow:hidden;background:var(--egg)}
+.pc .clip video,.pc .clip img{display:block;width:100%;height:100%;object-fit:cover}
+.pc .tag{position:absolute;left:12px;bottom:12px;background:rgba(20,17,16,.78);color:#fff;font-size:13px;font-weight:700;padding:6px 11px;border-radius:999px}
+.pc .phone{position:absolute;right:0;bottom:0;width:50%;aspect-ratio:390/844;border:6px solid var(--ink);border-radius:30px;overflow:hidden;background:#141110;box-shadow:0 26px 56px rgba(29,24,16,.28)}
+.pc .phone video{display:block;width:100%;height:100%;object-fit:cover}
+@media(min-width:900px){.pc .phone{border-width:8px;border-radius:38px}}
+.pc-cap{text-align:center;margin-top:16px}
+/* footage reel */
+.reel{list-style:none;padding:0;margin:34px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2.4vw,28px)}
+.reel.two{grid-template-columns:repeat(2,1fr);max-width:720px}
+.reel figure{margin:0}
+.reel .clip{border-radius:18px;overflow:hidden;background:var(--egg);aspect-ratio:9/16}
+.reel video{display:block;width:100%;height:100%;object-fit:cover}
+.reel figcaption{margin-top:10px;font-size:16px;font-weight:800}
+@media (max-width:820px){.reel:not(.two){display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 24px;margin-left:-24px;margin-right:-24px;padding:0 24px 6px;scrollbar-width:none}.reel:not(.two)::-webkit-scrollbar{display:none}.reel:not(.two) li{flex:0 0 62%;scroll-snap-align:start}}
+.sig,.lived .shot{margin-top:18px}
+.lived .lede{max-width:40ch}
+/* three doors: a bold line and a quiet one */
+.doors a{flex-wrap:nowrap}
+.doors a>span{display:block}
+.doors a small{display:block;font-size:16px;font-weight:500;color:var(--muted);margin-top:4px}
+/* Trip pricing waits on the TRIP_PRICING_LIVE flag in each page that shows it. */
+html:not(.trip-pricing) [data-trip-pricing=live],html.trip-pricing [data-trip-pricing=now]{display:none!important}
+/* four nav items fit a 360px phone without a sideways scroll */
+@media(max-width:820px){.top .mnav{gap:14px;padding:0 20px 10px;justify-content:space-between}.top .mnav a{font-size:14px;padding:10px 0;margin:-10px 0}}
+@media(max-width:380px){.top .mnav{gap:10px}.top .mnav a{font-size:13px}}
+/* one screen, one line per tab (Cash App Fall Release move, M10) */
+.tabs-row{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,2vw,24px)}
+.tabs-row .scrn{border:5px solid var(--ink);border-radius:22px;overflow:hidden;background:#141110;aspect-ratio:560/596}
+.tabs-row img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.tabs-row b{display:block;font-size:clamp(17px,1.8vw,20px);font-weight:900;margin-top:12px}
+.tabs-row span{display:block;font-size:16px;color:var(--muted);line-height:1.35}
+@media (max-width:820px){.tabs-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 24px;margin-left:-24px;margin-right:-24px;padding:0 24px 6px;scrollbar-width:none}.tabs-row::-webkit-scrollbar{display:none}.tabs-row li{flex:0 0 72%;scroll-snap-align:start}}
+/* the place, set big, like a travel editorial (Travel Next Level move) */
+.reel figcaption b{display:block;font-size:clamp(26px,3vw,38px);font-weight:900;letter-spacing:-.03em;line-height:1}
+.reel figcaption span{display:block;margin-top:6px;font-size:15px;font-weight:700;color:var(--muted)}
+/* closer: huge type, one loud accent (Lando Norris move, M13) */
+.closer .h2.big{font-size:clamp(48px,8vw,104px);line-height:.95;letter-spacing:-.04em}
+.top .go{transition:background .2s,box-shadow .2s}
+.top .go.quiet{background:transparent;box-shadow:inset 0 0 0 1.5px var(--ink)}
+/* ---- Henway home + premier apps (2026-12-07, round 3) ----
+   The home is Henway's page; one premier app is featured right under the hero.
+   Content comes from scripts/premier.json via scripts/v7page.py. */
+.hw-hero{padding:clamp(36px,6vw,80px) 0 8px}
+.hw-hero .h1{max-width:16ch}
+.hw-hero .lede{max-width:36ch;margin-bottom:0}
+.featured{padding-top:clamp(28px,4vw,48px)}
+.featured .fh{font-size:clamp(36px,5vw,60px)}
+.top .go .sm{display:none}
+@media(max-width:520px){.top .go .lg{display:none}.top .go .sm{display:inline}}
+.shelf-premier{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:72px}
+.app-card{display:grid;gap:32px;align-items:center}
+@media(min-width:900px){.app-card{grid-template-columns:1fr 1fr;gap:56px}.app-card .p{order:2}}
+.app-card .lede{max-width:32ch}
+.hw-hero .wrap{grid-template-columns:1fr!important;gap:18px}
+.hw-hero .h1 em{white-space:nowrap}
+.closer .cta .go{flex:0 1 340px}
+.app-card .c{order:1}.app-card .p{order:2}

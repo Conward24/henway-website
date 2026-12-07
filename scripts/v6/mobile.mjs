@@ -18,9 +18,8 @@ const base = process.env.BASE || 'http://127.0.0.1:8765';
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const shotDir = arg('--shots', null); if (shotDir) mkdirSync(shotDir, { recursive: true });
 const widths = arg('--widths', '360,375,390,414,430').split(',').map(Number);
-const PAGES = [['home', '/index.html'], ['apps', '/apps.html'], ['pricing', '/pricing.html'], ['method', '/method.html'], ['trust', '/trust.html'],
-  ['which', '/which-tool.html'], ['coaches', '/coaches.html'], ['getpaid', '/get-paid.html'], ['setup', '/get-paid/setup.html'], ['support', '/support.html'], ['st-workout', '/apps/workout.html'], ['st-potluck', '/apps/potluck.html'], ['st-deals', '/apps/deals.html'], ['st-recipes', '/apps/recipes.html'], ['st-trip', '/apps/trip.html'], ['st-renewals', '/apps/renewals.html'],
-  ['studio', '/studio.html'], ['consultants', '/consultants.html'], ['dpa', '/dpa.html']];
+const PAGES = [['home', '/index.html'], ['trip', '/trip-together.html'], ['pricing', '/pricing.html'], ['method', '/method.html'], ['trust', '/trust.html'],
+  ['getpaid', '/get-paid.html'], ['setup', '/get-paid/setup.html'], ['support', '/support.html'], ['studio', '/studio.html'], ['dpa', '/dpa.html']];
 const UA = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1';
 
 const prof = mkdtempSync(path.join(tmpdir(), 'hw-mobile-'));
