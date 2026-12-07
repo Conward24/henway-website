@@ -10,42 +10,42 @@
     {
       "source": "/apps",
       "destination": "/trip-together",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/apps/trip",
       "destination": "/trip-together",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/apps/:slug*",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/coaches",
       "destination": "/studio",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/consultants",
       "destination": "/studio",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/which-tool",
       "destination": "/method",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/gift",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/sermon",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/live",
@@ -55,7 +55,7 @@
     {
       "source": "/examples",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/the-walk",

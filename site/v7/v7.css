@@ -259,3 +259,17 @@ html:not(.trip-pricing) [data-trip-pricing=live],html.trip-pricing [data-trip-pr
 /* four nav items fit a 360px phone without a sideways scroll */
 @media(max-width:820px){.top .mnav{gap:14px;padding:0 20px 10px;justify-content:space-between}.top .mnav a{font-size:14px;padding:10px 0;margin:-10px 0}}
 @media(max-width:380px){.top .mnav{gap:10px}.top .mnav a{font-size:13px}}
+/* one screen, one line per tab (Cash App Fall Release move, M10) */
+.tabs-row{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,2vw,24px)}
+.tabs-row .scrn{border:5px solid var(--ink);border-radius:22px;overflow:hidden;background:#141110;aspect-ratio:560/596}
+.tabs-row img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.tabs-row b{display:block;font-size:clamp(17px,1.8vw,20px);font-weight:900;margin-top:12px}
+.tabs-row span{display:block;font-size:16px;color:var(--muted);line-height:1.35}
+@media (max-width:820px){.tabs-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 24px;margin-left:-24px;margin-right:-24px;padding:0 24px 6px;scrollbar-width:none}.tabs-row::-webkit-scrollbar{display:none}.tabs-row li{flex:0 0 72%;scroll-snap-align:start}}
+/* the place, set big, like a travel editorial (Travel Next Level move) */
+.reel figcaption b{display:block;font-size:clamp(26px,3vw,38px);font-weight:900;letter-spacing:-.03em;line-height:1}
+.reel figcaption span{display:block;margin-top:6px;font-size:15px;font-weight:700;color:var(--muted)}
+/* closer: huge type, one loud accent (Lando Norris move, M13) */
+.closer .h2.big{font-size:clamp(48px,8vw,104px);line-height:.95;letter-spacing:-.04em}
+.top .go{transition:background .2s,box-shadow .2s}
+.top .go.quiet{background:transparent;box-shadow:inset 0 0 0 1.5px var(--ink)}

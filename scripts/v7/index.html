@@ -2,8 +2,8 @@
  <div class="c">
   <p class="eyebrow">Trip Together</p>
   <h1 class="h1">Your own <em>travel agent.</em></h1>
-  <p class="lede">Where you stay, what you do each day, and what it all costs. In one place.</p>
-  <div class="cta"><a class="go" href="https://app.henwayai.com/try?from=x3K3LckbB-tlecdfiJaIS1ET&amp;utm_source=site&amp;utm_medium=home&amp;utm_campaign=trip-together" data-soft-tag data-cta="home-try">Try it free</a><a class="more" href="https://api.henwayai.com/s/x3K3LckbB-tlecdfiJaIS1ET" data-cta="home-sample">Open a sample trip</a></div>
+  <p class="lede">An AI trip planner for any trip. Where you stay, what you do each day, and what it all costs, in one place.</p>
+  <div class="cta"><a class="go" href="https://app.henwayai.com/try?from=x3K3LckbB-tlecdfiJaIS1ET&amp;utm_source=site&amp;utm_medium=home&amp;utm_campaign=trip-together" data-soft-tag data-cta="home-try" data-hero-cta>Try it free</a><a class="more" href="https://api.henwayai.com/s/x3K3LckbB-tlecdfiJaIS1ET" data-cta="home-sample">Open a sample trip</a></div>
   <p class="small free"><span data-trip-pricing="now">Free to try. No monthly bill.</span><span data-trip-pricing="live">Free preview of your own trip. No monthly bill.</span></p>
  </div>
  <div class="b">
@@ -26,8 +26,8 @@
  <h2 class="h2">Built from <em>my own trips.</em></h2>
  <p class="lede">I travel solo and plan every trip myself, so I built my own travel agent.</p>
  <ul class="reel two">
-  <li><figure><div class="clip"><video data-src="/premier/porto-douro-2024-v1.mp4" poster="/premier/porto-douro-2024-v1.webp" muted loop playsinline preload="none" aria-label="The Douro river and Porto's red roofs from above"></video></div><figcaption>Porto, August 2024</figcaption></figure></li>
-  <li><figure><div class="clip"><video data-src="/premier/lisbon-avenue-2026-v1.mp4" poster="/premier/lisbon-avenue-2026-v1.webp" muted loop playsinline preload="none" aria-label="A tree-lined Lisbon avenue with patterned stone sidewalks"></video></div><figcaption>Lisbon, June 2026</figcaption></figure></li>
+  <li><figure><div class="clip"><video data-src="/premier/porto-douro-2024-v1.mp4" poster="/premier/porto-douro-2024-v1.webp" muted loop playsinline preload="none" aria-label="The Douro river and Porto's red roofs from above"></video></div><figcaption><b>Porto</b><span>August 2024</span></figcaption></figure></li>
+  <li><figure><div class="clip"><video data-src="/premier/lisbon-avenue-2026-v1.mp4" poster="/premier/lisbon-avenue-2026-v1.webp" muted loop playsinline preload="none" aria-label="A tree-lined Lisbon avenue with patterned stone sidewalks"></video></div><figcaption><b>Lisbon</b><span>June 2026</span></figcaption></figure></li>
  </ul>
  <p class="small sig">Michael, Henway&rsquo;s founder. Shot on trips he took before Trip Together existed.</p>
 </div></section>
@@ -56,7 +56,12 @@
 </div></section>
 
 <section class="closer"><div class="wrap">
- <h2 class="h2">Where to next?</h2>
+ <h2 class="h2 big">Where to next?</h2>
  <p class="lede" style="margin-left:auto;margin-right:auto">Plan your own trip. Free to try.</p>
  <div class="cta" style="justify-content:center"><a class="go" href="https://app.henwayai.com/try?from=x3K3LckbB-tlecdfiJaIS1ET&amp;utm_source=site&amp;utm_medium=home&amp;utm_campaign=tt-close" data-soft-tag data-cta="home-close">Try it free</a></div>
 </div></section>
+<script>
+/* One yellow button per screen: the nav's button steps back while the hero's is in view. */
+(function(){var h=document.querySelector('[data-hero-cta]'),n=document.querySelector('.top .go');if(!h||!n||!('IntersectionObserver' in window))return;
+new IntersectionObserver(function(es){n.classList.toggle('quiet',es[0].isIntersecting)}).observe(h)})();
+</script>
