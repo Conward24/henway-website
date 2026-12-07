@@ -225,7 +225,7 @@ pre,code{white-space:pre-wrap;overflow-wrap:anywhere}
 .trip-hero .wrap{grid-template-areas:"c" "p" "b";row-gap:28px}
 .trip-hero .c{grid-area:c}.trip-hero .p{grid-area:p}.trip-hero .b{grid-area:b}
 .trip-hero .beats{margin-top:0}
-.trip-hero .h1 em{white-space:nowrap}
+.trip-hero .h1 em,.tt .h1 em{white-space:nowrap}
 @media(min-width:900px){.trip-hero .wrap{grid-template-columns:1fr 1fr;grid-template-areas:"c p" "b p";column-gap:56px;row-gap:28px}.trip-hero .c{align-self:end}.trip-hero .b{align-self:start}}
 .trip-hero .lede{max-width:30ch}
 .trip-hero .free{margin-top:14px}
