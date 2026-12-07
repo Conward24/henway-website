@@ -273,3 +273,21 @@ html:not(.trip-pricing) [data-trip-pricing=live],html.trip-pricing [data-trip-pr
 .closer .h2.big{font-size:clamp(48px,8vw,104px);line-height:.95;letter-spacing:-.04em}
 .top .go{transition:background .2s,box-shadow .2s}
 .top .go.quiet{background:transparent;box-shadow:inset 0 0 0 1.5px var(--ink)}
+/* ---- Henway home + premier apps (2026-12-07, round 3) ----
+   The home is Henway's page; one premier app is featured right under the hero.
+   Content comes from scripts/premier.json via scripts/v7page.py. */
+.hw-hero{padding:clamp(36px,6vw,80px) 0 8px}
+.hw-hero .h1{max-width:16ch}
+.hw-hero .lede{max-width:36ch;margin-bottom:0}
+.featured{padding-top:clamp(28px,4vw,48px)}
+.featured .fh{font-size:clamp(36px,5vw,60px)}
+.top .go .sm{display:none}
+@media(max-width:520px){.top .go .lg{display:none}.top .go .sm{display:inline}}
+.shelf-premier{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:72px}
+.app-card{display:grid;gap:32px;align-items:center}
+@media(min-width:900px){.app-card{grid-template-columns:1fr 1fr;gap:56px}.app-card .p{order:2}}
+.app-card .lede{max-width:32ch}
+.hw-hero .wrap{grid-template-columns:1fr!important;gap:18px}
+.hw-hero .h1 em{white-space:nowrap}
+.closer .cta .go{flex:0 1 340px}
+.app-card .c{order:1}.app-card .p{order:2}

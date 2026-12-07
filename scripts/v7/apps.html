@@ -1,0 +1,21 @@
+<section class="hero hw-hero"><div class="wrap">
+ <h1 class="h1">Apps, <em>ready to use.</em></h1>
+ <p class="lede">Each one comes from something Michael does himself. Try it free, then keep it.</p>
+</div></section>
+
+<section class="featured"><div class="wrap">
+ <!-- Every premier app gets a card, filled in from scripts/premier.json (max 3, rotate by season). -->
+ <!--premier:shelf-->
+</div></section>
+
+<section class="closer"><div class="wrap">
+ <h2 class="h2">Don&rsquo;t see yours?</h2>
+ <p class="lede" style="margin-left:auto;margin-right:auto">Make your own by saying what you need. Or have Michael build it.</p>
+ <div class="cta" style="justify-content:center"><a class="go" href="https://app.henwayai.com/try?utm_source=site&amp;utm_medium=apps&amp;utm_campaign=close" data-soft-tag data-cta="apps-make">Make yours free</a></div>
+ <p class="small" style="margin-top:16px"><a class="more" style="border-color:#d9cfbb" href="/studio" data-cta="apps-studio">Custom builds</a></p>
+</div></section>
+<script>
+/* One yellow button per screen: the nav's button steps back while an app's button is in view. */
+(function(){var h=document.querySelector('[data-hero-cta]'),n=document.querySelector('.top .go');if(!h||!n||!('IntersectionObserver' in window))return;
+new IntersectionObserver(function(es){n.classList.toggle('quiet',es[0].isIntersecting)}).observe(h)})();
+</script>

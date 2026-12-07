@@ -8,18 +8,13 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/apps",
-      "destination": "/trip-together",
-      "statusCode": 301
-    },
-    {
       "source": "/apps/trip",
       "destination": "/trip-together",
       "statusCode": 301
     },
     {
-      "source": "/apps/:slug*",
-      "destination": "/",
+      "source": "/apps/:slug+",
+      "destination": "/apps",
       "statusCode": 301
     },
     {
@@ -39,12 +34,12 @@
     },
     {
       "source": "/gift",
-      "destination": "/",
+      "destination": "/apps",
       "statusCode": 301
     },
     {
       "source": "/sermon",
-      "destination": "/",
+      "destination": "/apps",
       "statusCode": 301
     },
     {
@@ -54,7 +49,7 @@
     },
     {
       "source": "/examples",
-      "destination": "/",
+      "destination": "/apps",
       "statusCode": 301
     },
     {
