@@ -21,10 +21,10 @@
       "clip_poster": "/premier/lisbon-tram-2024-v1.webp",
       "clip_alt": "A yellow tram coming down a narrow Lisbon street",
       "clip_tag": "Lisbon, 2024",
-      "loop": "/premier/trip-together-loop-v2.mp4",
-      "loop_poster": "/premier/trip-together-poster-v1.jpg",
-      "loop_alt": "Trip Together running a sample trip to Lima: the total, then picking a stay moves it, then the checklist.",
-      "loop_cap": "The real app, running a sample trip to Lima.",
+      "loop": "/premier/trip-together-loop-v3.mp4",
+      "loop_poster": "/premier/trip-together-poster-v2.jpg",
+      "loop_alt": "Trip Together running a sample trip to Lisbon and Porto: the total, then picking a stay moves it, then the checklist.",
+      "loop_cap": "The real app, running a sample trip to Lisbon and Porto.",
       "sample_label": "Open a sample trip"
     }
   ]
