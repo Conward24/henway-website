@@ -45,7 +45,7 @@ def featured(a):
   <p class="eyebrow">Featured app &middot; {a["name"]}</p>
   <h2 class="h1 fh">{gold(a["line"])}</h2>
   <p class="lede">{a["lede"]}</p>
-  <div class="cta"><a class="go" href="{tryurl(a, "home")}" data-soft-tag data-cta="home-try" data-hero-cta>Try it free</a><a class="more" href="{a["sample"]}" data-cta="home-sample">{a["sample_label"]}</a></div>
+  <div class="cta"><a class="go" href="{tryurl(a, "home")}" data-soft-tag data-cta="home-try" data-hero-cta>Try it free</a></div>
  </div>
  <div class="b">
   <ul class="beats">{beats}</ul>
@@ -62,7 +62,7 @@ def shelf():
   <p class="eyebrow">{a["name"]}</p>
   <h2 class="h2">{gold(a["line"])}</h2>
   <p class="lede">{a["lede"]}</p>
-  <div class="cta"><a class="go" href="{tryurl(a, "apps")}" data-soft-tag data-cta="apps-try-{a["slug"]}" data-hero-cta>Try it free</a><a class="more" href="{a["sample"]}" data-cta="apps-sample-{a["slug"]}">{a["sample_label"]}</a></div>
+  <div class="cta"><a class="go" href="{tryurl(a, "apps")}" data-soft-tag data-cta="apps-try-{a["slug"]}" data-hero-cta>Try it free</a></div>
   <p class="small sig">&ldquo;{a["founder"]}&rdquo; Michael, Henway&rsquo;s founder. <a class="more" href="{a["page"]}">How it works</a></p>
  </div></li>''')
     return '<ul class="shelf-premier">' + ''.join(out) + '</ul>'
