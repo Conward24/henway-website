@@ -15,6 +15,7 @@
       "founder": "I travel solo and plan every trip myself, so I built my own travel agent.",
       "page": "/trip-together",
       "try": "https://api.henwayai.com/s/x3K3LckbB-tlecdfiJaIS1ET",
+      "go": "#go=plan",
       "campaign": "trip-together",
       "sample": "https://api.henwayai.com/s/x3K3LckbB-tlecdfiJaIS1ET",
       "clip": "/premier/lisbon-tram-2024-v1.mp4",

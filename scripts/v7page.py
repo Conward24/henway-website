@@ -26,7 +26,7 @@ tail = src[src.index('</main>') + len('</main>'):]
 
 def tryurl(a, medium, campaign=None):
     sep = '&amp;' if '?' in a['try'] else '?'
-    return f"{a['try'].replace('&', '&amp;')}{sep}utm_source=site&amp;utm_medium={medium}&amp;utm_campaign={campaign or a['campaign']}"
+    return f"{a['try'].replace('&', '&amp;')}{sep}utm_source=site&amp;utm_medium={medium}&amp;utm_campaign={campaign or a['campaign']}{a.get('go', '')}"
 
 def gold(line):
     w = line.split()

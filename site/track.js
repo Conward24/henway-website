@@ -41,7 +41,7 @@
     } catch (e) { /* fall back to what is stored */ }
     if (!src.utm_source) return;
 
-    var links = document.querySelectorAll('a[href*="app.henwayai.com"]');
+    var links = document.querySelectorAll('a[href*="app.henwayai.com"], a[href*="api.henwayai.com/s/"]');
     for (var i = 0; i < links.length; i++) {
       var a = links[i];
       try {
