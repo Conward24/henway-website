@@ -217,20 +217,26 @@ pre,code{white-space:pre-wrap;overflow-wrap:anywhere}
 .plans ul{margin:12px 0 0;padding-left:18px;font-size:16px;line-height:1.7}
 .eyebrow{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--goldt)}
 
-/* ---- Trip Together first (2026-12-07) ---------------------------------------
+/* ---- Premier app first (2026-12-07) ---------------------------------------
    The home leads with the premier app: his real footage as a postcard with the
-   real app resting on its corner. Shared by / and /trip-together. */
+   real app resting on its corner. Shared by / and /fly-the-coop. */
 .trip-hero{padding-top:clamp(28px,5vw,64px)}
 .trip-hero .wrap{display:grid;gap:40px;align-items:center}
 .trip-hero .wrap{grid-template-areas:"c" "p" "b";row-gap:28px}
 .trip-hero .c{grid-area:c}.trip-hero .p{grid-area:p}.trip-hero .b{grid-area:b}
 .trip-hero .beats{margin-top:0}
-.trip-hero .h1 em,.tt .h1 em{white-space:nowrap}
+.trip-hero .h1 em,.tt .h1 em,.app-card .h2 em{white-space:nowrap}
+/* "Watch the price." stays on one line down to a 360px phone */
+@media(max-width:380px){.tt .h1{font-size:37px}}
 @media(min-width:900px){.trip-hero .wrap{grid-template-columns:1fr 1fr;grid-template-areas:"c p" "b p";column-gap:56px;row-gap:28px}.trip-hero .c{align-self:end}.trip-hero .b{align-self:start}}
 .trip-hero .lede{max-width:30ch}
 .trip-hero .free{margin-top:14px}
 .beats{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:10px;font-size:18px;font-weight:700}
 .beats li span{color:var(--goldt)}
+/* the premier app's name above its headline: the site's heading type in the site's gold, so it reads as a name
+   (the app sets it in brand yellow on black; yellow on paper is 1.4:1, gold is 3.6:1 at this size) */
+.wordmark{margin:0 0 16px;line-height:1;color:var(--gold)}
+.eyebrow+.wordmark{margin-top:8px}
 /* the postcard: footage card + phone resting on its corner */
 .pc{position:relative;width:100%;max-width:520px;margin:0 auto;aspect-ratio:1/1.16}
 .pc .clip{position:absolute;left:0;top:0;width:64%;height:80%;border-radius:22px;overflow:hidden;background:var(--egg)}
@@ -261,6 +267,7 @@ html:not(.trip-pricing) [data-trip-pricing=live],html.trip-pricing [data-trip-pr
 @media(max-width:380px){.top .mnav{gap:10px}.top .mnav a{font-size:13px}}
 /* one screen, one line per tab (Cash App Fall Release move, M10) */
 .tabs-row{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,2vw,24px)}
+.tabs-row.three{grid-template-columns:repeat(3,1fr);max-width:900px}
 .tabs-row .scrn{border:5px solid var(--ink);border-radius:22px;overflow:hidden;background:#141110;aspect-ratio:560/596}
 .tabs-row img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
 .tabs-row b{display:block;font-size:clamp(17px,1.8vw,20px);font-weight:900;margin-top:12px}

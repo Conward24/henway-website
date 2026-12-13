@@ -28,9 +28,10 @@ def tryurl(a, medium, campaign=None):
     sep = '&amp;' if '?' in a['try'] else '?'
     return f"{a['try'].replace('&', '&amp;')}{sep}utm_source=site&amp;utm_medium={medium}&amp;utm_campaign={campaign or a['campaign']}{a.get('go', '')}"
 
-def gold(line):
+def gold(line, n=2):
+    """Set the last n words in gold (premier.json "gold_words", default 2)."""
     w = line.split()
-    return ' '.join(w[:-2]) + ' <em>' + ' '.join(w[-2:]) + '</em>' if len(w) > 2 else f'<em>{line}</em>'
+    return ' '.join(w[:-n]) + ' <em>' + ' '.join(w[-n:]) + '</em>' if len(w) > n else f'<em>{line}</em>'
 
 def postcard(a):
     return (f'<div class="pc"><div class="clip"><video src="{a["clip"]}" poster="{a["clip_poster"]}" autoplay muted loop playsinline preload="metadata" aria-label="{a["clip_alt"]}"></video><span class="tag">{a["clip_tag"]}</span></div>'
@@ -42,8 +43,9 @@ def featured(a):
     beats = ''.join(f'<li>{b.replace("&#10022;", "<span>&#10022;</span>")}</li>' for b in a['beats'])
     return f'''<section class="trip-hero featured" aria-label="Featured app"><div class="wrap">
  <div class="c">
-  <p class="eyebrow">Featured app &middot; {a["name"]}</p>
-  <h2 class="h1 fh">{gold(a["line"])}</h2>
+  <p class="eyebrow">Featured app</p>
+  <p class="h2 wordmark">{a["name"]}</p>
+  <h2 class="h1 fh">{gold(a["line"], a.get("gold_words", 2))}</h2>
   <p class="lede">{a["lede"]}</p>
   <div class="cta"><a class="go" href="{tryurl(a, "home")}" data-soft-tag data-cta="home-try" data-hero-cta>Try it free</a></div>
  </div>
@@ -60,7 +62,7 @@ def shelf():
     for a in PREMIER:
         out.append(f'''<li class="app-card"><div class="p">{postcard(a)}</div><div class="c">
   <p class="eyebrow">{a["name"]}</p>
-  <h2 class="h2">{gold(a["line"])}</h2>
+  <h2 class="h2">{gold(a["line"], a.get("gold_words", 2))}</h2>
   <p class="lede">{a["lede"]}</p>
   <div class="cta"><a class="go" href="{tryurl(a, "apps")}" data-soft-tag data-cta="apps-try-{a["slug"]}" data-hero-cta>Try it free</a></div>
   <p class="small sig">&ldquo;{a["founder"]}&rdquo; Michael, Henway&rsquo;s founder. <a class="more" href="{a["page"]}">How it works</a></p>
@@ -93,9 +95,9 @@ nav = ('<header class="top"><div class="wrap"><a class="logo" href="/"><img src=
        f'<a class="go" href="{tryurl(FEATURED, "nav")}" data-soft-tag data-cta="nav-try"><span class="lg">Try {FEATURED["name"]}</span><span class="sm">Try it free</span></a></div>'
        f'<nav class="mnav" aria-label="Main, small screens">{links(True)}</nav></header>')
 
-foot = '''<footer class="foot"><div class="wrap">
+foot = f'''<footer class="foot"><div class="wrap">
 <div><img src="/v6/img/logo-black.png" alt="Henway" width="112" height="28"><p class="small" style="margin-top:10px">Use one. Make one. Or hand it over.</p></div>
-<div><b>Product</b><a href="/apps">Apps</a><a href="/trip-together">Trip Together</a><a href="/method">Make your own</a><a href="/get-paid" data-gate="payments">Get paid</a><a href="https://app.henwayai.com/shelf" data-gate="copies">Browse the shelf</a><a href="/pricing">Pricing</a><a href="/trust">Trust</a></div>
+<div><b>Product</b><a href="/apps">Apps</a><a href="{FEATURED["page"]}">{FEATURED["name"]}</a><a href="/method">Make your own</a><a href="/get-paid" data-gate="payments">Get paid</a><a href="https://app.henwayai.com/shelf" data-gate="copies">Browse the shelf</a><a href="/pricing">Pricing</a><a href="/trust">Trust</a></div>
 <div><b>More</b><a href="/studio">Custom builds</a><a href="/dpa">DPA</a></div>
 <div><b>Help</b><a href="/support">Support</a><a href="https://app.henwayai.com/privacy">Privacy</a><a href="https://app.henwayai.com/terms">Terms</a><a href="https://app.henwayai.com/terms#shelf" data-gate="copies">Seller terms</a><a href="https://app.henwayai.com/privacy/delete">Delete my data</a><a href="mailto:support@henwayai.com">Contact</a></div>
 <div class="legal">&copy; 2026 Henway LLC. Patent-pending technology. Product names on this site are trademarks of their owners. Henway is not affiliated with any of them and earns nothing when it recommends one.</div>

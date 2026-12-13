@@ -1,32 +1,33 @@
 {
-  "_how": "Premier apps: ready-made apps built from something Michael does himself. EDIT THIS FILE to feature, add or swap one, then rebuild: for p in index apps trip-together pricing method studio support trust dpa get-paid get-paid/setup; do python3 scripts/v7page.py site/$p.html scripts/v7/$p.html; done. The app with \"featured\": true fills the home's featured block and the nav button; every app in the list gets a card on /apps (max 3, rotate by season). Each app also has its own page (e.g. site/trip-together.html). Assets: put real footage and a real app recording in site/premier/ with a NEW filename per version (cached a year).",
+  "_how": "Premier apps: ready-made apps built from something Michael does himself. EDIT THIS FILE to feature, add or swap one, then rebuild: for p in index apps fly-the-coop pricing method studio support trust dpa get-paid get-paid/setup; do python3 scripts/v7page.py site/$p.html scripts/v7/$p.html; done. The app with \"featured\": true fills the home's featured block and the nav button; every app in the list gets a card on /apps (max 3, rotate by season). Each app also has its own page (e.g. site/fly-the-coop.html). Assets: put real footage and a real app recording in site/premier/ with a NEW filename per version (cached a year). \"gold_words\" = how many words at the end of \"line\" are set in gold (default 2). \"go\" is an optional #hash added to the app link; leave it empty so buttons land on the app's first screen.",
   "apps": [
     {
       "featured": true,
-      "slug": "trip-together",
-      "name": "Trip Together",
-      "line": "Your own travel agent.",
-      "lede": "Where you stay, what you do each day, and what it all costs, in one place.",
+      "slug": "fly-the-coop",
+      "name": "Fly the Coop",
+      "line": "Build the trip. Watch the price.",
+      "lede": "Every pick updates your total.",
       "beats": [
-        "Pick a stay. The total moves.",
-        "&#10022; Ask: where could I save $500?",
-        "Tick it off before you go."
+        "Tap a pick. The total changes.",
+        "Say where, or start from a budget.",
+        "See it on TikTok, then add it."
       ],
-      "founder": "I travel solo and plan every trip myself, so I built my own travel agent.",
-      "page": "/trip-together",
-      "try": "https://api.henwayai.com/s/x3K3LckbB-tlecdfiJaIS1ET",
-      "go": "#go=plan",
-      "campaign": "trip-together",
-      "sample": "https://api.henwayai.com/s/x3K3LckbB-tlecdfiJaIS1ET",
+      "founder": "Travel is available if you plan it right. I built this to get the trip I want inside a budget I can keep.",
+      "page": "/fly-the-coop",
+      "try": "https://henway.app/s/x3K3LckbB-tlecdfiJaIS1ET",
+      "go": "",
+      "campaign": "fly-the-coop",
+      "sample": "https://henway.app/s/x3K3LckbB-tlecdfiJaIS1ET",
       "clip": "/premier/lisbon-tram-2024-v1.mp4",
       "clip_poster": "/premier/lisbon-tram-2024-v1.webp",
       "clip_alt": "A yellow tram coming down a narrow Lisbon street",
       "clip_tag": "Lisbon, 2024",
-      "loop": "/premier/trip-together-loop-v3.mp4",
-      "loop_poster": "/premier/trip-together-poster-v2.jpg",
-      "loop_alt": "Trip Together running a sample trip to Lisbon and Porto: the total, then picking a stay moves it, then the checklist.",
+      "loop": "/premier/fly-the-coop-loop-v3.mp4",
+      "loop_poster": "/premier/fly-the-coop-poster-v2.jpg",
+      "loop_alt": "Fly the Coop on its sample trip: a pick is tapped and the total changes.",
       "loop_cap": "The real app, running a sample trip to Lisbon and Porto.",
-      "sample_label": "Open a sample trip"
+      "sample_label": "Open a sample trip",
+      "gold_words": 3
     }
   ]
 }

@@ -9,7 +9,12 @@
   "redirects": [
     {
       "source": "/apps/trip",
-      "destination": "/trip-together",
+      "destination": "/fly-the-coop",
+      "statusCode": 301
+    },
+    {
+      "source": "/trip-together",
+      "destination": "/fly-the-coop",
       "statusCode": 301
     },
     {
