@@ -41,14 +41,14 @@
     } catch (e) { /* fall back to what is stored */ }
     if (!src.utm_source) return;
 
-    var links = document.querySelectorAll('a[href*="app.henwayai.com"], a[href*="api.henwayai.com/s/"]');
+    var links = document.querySelectorAll('a[href*="app.henwayai.com"], a[href*="api.henwayai.com/s/"], a[href*="henway.app/s/"]');
     for (var i = 0; i < links.length; i++) {
       var a = links[i];
       try {
         var u = new URL(a.href);
         // A link's own tag wins, unless it is marked data-soft-tag: those carry
         // the site's internal tag only as a fallback, so an ad or bio tag that
-        // brought this visitor survives the click (Trip Together, 2026-12-03).
+        // brought this visitor survives the click (the premier app buttons, 2026-12-03).
         if (u.searchParams.get('utm_source')) {
           if (!a.hasAttribute('data-soft-tag')) continue;
           FIELDS.forEach(function (f) { u.searchParams.delete(f); });
