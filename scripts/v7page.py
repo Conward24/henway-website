@@ -43,7 +43,8 @@ def featured(a):
     beats = ''.join(f'<li>{b.replace("&#10022;", "<span>&#10022;</span>")}</li>' for b in a['beats'])
     return f'''<section class="trip-hero featured" aria-label="Featured app"><div class="wrap">
  <div class="c">
-  <p class="eyebrow">Featured app &middot; {a["name"]}</p>
+  <p class="eyebrow">Featured app</p>
+  <p class="h2 wordmark">{a["name"]}</p>
   <h2 class="h1 fh">{gold(a["line"], a.get("gold_words", 2))}</h2>
   <p class="lede">{a["lede"]}</p>
   <div class="cta"><a class="go" href="{tryurl(a, "home")}" data-soft-tag data-cta="home-try" data-hero-cta>Try it free</a></div>

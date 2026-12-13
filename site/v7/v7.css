@@ -233,8 +233,9 @@ pre,code{white-space:pre-wrap;overflow-wrap:anywhere}
 .trip-hero .free{margin-top:14px}
 .beats{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:10px;font-size:18px;font-weight:700}
 .beats li span{color:var(--goldt)}
-/* the app's own mark for a live price, darkened to read on paper */
-.live-dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#2e9e4a;margin-right:8px;vertical-align:1px}
+/* the premier app's name, set in the site's own heading type above its headline */
+.wordmark{margin:0 0 16px;line-height:1}
+.eyebrow+.wordmark{margin-top:8px}
 /* the postcard: footage card + phone resting on its corner */
 .pc{position:relative;width:100%;max-width:520px;margin:0 auto;aspect-ratio:1/1.16}
 .pc .clip{position:absolute;left:0;top:0;width:64%;height:80%;border-radius:22px;overflow:hidden;background:var(--egg)}
