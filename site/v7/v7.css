@@ -233,8 +233,9 @@ pre,code{white-space:pre-wrap;overflow-wrap:anywhere}
 .trip-hero .free{margin-top:14px}
 .beats{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:10px;font-size:18px;font-weight:700}
 .beats li span{color:var(--goldt)}
-/* the premier app's name, set in the site's own heading type above its headline */
-.wordmark{margin:0 0 16px;line-height:1}
+/* the premier app's name above its headline: the site's heading type in the site's gold, so it reads as a name
+   (the app sets it in brand yellow on black; yellow on paper is 1.4:1, gold is 3.6:1 at this size) */
+.wordmark{margin:0 0 16px;line-height:1;color:var(--gold)}
 .eyebrow+.wordmark{margin-top:8px}
 /* the postcard: footage card + phone resting on its corner */
 .pc{position:relative;width:100%;max-width:520px;margin:0 auto;aspect-ratio:1/1.16}
