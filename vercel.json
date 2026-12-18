@@ -8,8 +8,13 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/trip-together",
+      "destination": "/fly-the-coop",
+      "statusCode": 301
+    },
+    {
       "source": "/apps/trip",
-      "destination": "/trip-together",
+      "destination": "/fly-the-coop",
       "statusCode": 301
     },
     {
