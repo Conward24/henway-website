@@ -6,11 +6,11 @@
       "slug": "fly-the-coop",
       "name": "Fly the Coop",
       "line": "Your own travel agent.",
-      "lede": "Real prices for flights, hotels and things to do, and what it all costs, in one place.",
+      "lede": "Say where, or say you&rsquo;re not sure. It finds real flights, stays and things to do, adds up the total, and lines up every booking link in order.",
       "beats": [
+        "Not sure where? Talk it through.",
         "Pick a stay. The total moves.",
-        "&#10022; Ask: what shouldn't I miss?",
-        "Tick it off before you go."
+        "Book direct, one link at a time."
       ],
       "founder": "I travel solo and plan every trip myself, so I built my own travel agent.",
       "page": "/fly-the-coop",
@@ -21,9 +21,9 @@
       "clip_poster": "/premier/lisbon-tram-2024-v1.webp",
       "clip_alt": "A yellow tram coming down a narrow Lisbon street",
       "clip_tag": "Lisbon, 2024",
-      "loop": "/premier/fly-the-coop-loop-v2.mp4",
-      "loop_poster": "/premier/fly-the-coop-poster-v1.jpg",
-      "loop_alt": "Fly the Coop running a sample trip to Lisbon: real flights and hotels with a total, then picking a stay moves it, then the booking list.",
+      "loop": "/premier/fly-the-coop-loop-v4.mp4",
+      "loop_poster": "/premier/fly-the-coop-poster-v2.jpg",
+      "loop_alt": "Fly the Coop planning a trip to Lisbon: typing the place, prices arriving, a different hotel changing the total, then a flight marked booked.",
       "loop_cap": "The real app, running a sample trip to Lisbon.",
       "sample_label": "Open a sample trip"
     }
