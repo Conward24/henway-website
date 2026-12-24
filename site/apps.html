@@ -87,7 +87,7 @@ if(d.keep_app&&d.keep_app.price)set('keep','$'+d.keep_app.price);
 if(d.app_ai){set('ai-free',d.app_ai.daily_free);set('ai-paid',d.app_ai.daily_paid)}
 if(d.app_payments&&d.app_payments.fee_bps!=null)set('fee',(d.app_payments.fee_bps/100)+'%');
 var s=d.studio_session;if(s){set('studio','$'+s.price);if(s.url)document.querySelectorAll('[data-live-href="studio"]').forEach(function(a){a.href=s.url})}
-var t=d.trip;if(t&&t.enabled){set('trip-first','$'+t.first);set('trip-next','$'+t.next);set('trip-place','$'+t.place);set('trip-included',t.included)}
+var t=d.trip;if(t&&t.enabled){set('trip-first','$'+t.first);set('trip-next','$'+t.next);if(t.route)set('trip-route','$'+t.route);set('trip-place','$'+t.place);set('trip-included',t.included)}
 (d.plans||[]).forEach(function(p){set('m-'+p.id,'$'+p.monthly_price);set('y-'+p.id,'or $'+p.annual_price.toLocaleString('en-US')+' a year')});
 }).catch(function(){})})();
 </script>
