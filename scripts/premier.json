@@ -6,11 +6,11 @@
       "slug": "fly-the-coop",
       "name": "Fly the Coop",
       "line": "Your own travel agent.",
-      "lede": "Keep the places that pull at you. It lays out a route, checks live fares, and lines up the links to book.",
+      "lede": "Keep the places that pull at you. It lays out a route, finds real prices, and lets you pay for your hotel right in the app.",
       "beats": [
         "Flip through places, each with a price.",
         "Say how long. Get a route.",
-        "Book direct, one link at a time."
+        "Pay for your hotel in the app. Book the rest direct."
       ],
       "founder": "I travel solo and plan every trip myself, so I built my own travel agent.",
       "page": "/fly-the-coop",
@@ -21,10 +21,10 @@
       "clip_poster": "/premier/lisbon-tram-2024-v1.webp",
       "clip_alt": "A yellow tram coming down a narrow Lisbon street",
       "clip_tag": "Lisbon, 2024",
-      "loop": "/premier/fly-the-coop-loop-v5.mp4",
-      "loop_poster": "/premier/fly-the-coop-poster-v3.jpg",
-      "loop_alt": "Fly the Coop from first look to booked: keeping Oaxaca, Antigua and Cartagena, the map, five weeks laid out as a route, live fares, two bookings marked, then the passport page stamped.",
-      "loop_cap": "The real app, planning five weeks from Miami. Fares as found on December 24, 2026.",
+      "loop": "/premier/fly-the-coop-loop-v6.mp4",
+      "loop_poster": "/premier/fly-the-coop-poster-v4.jpg",
+      "loop_alt": "Fly the Coop from first look to booked: keeping Lisbon and Seville, the map, two weeks laid out as a route, real prices, a hotel and things to do for each day, picking a room to pay for, then the passport page stamped.",
+      "loop_cap": "The real app, planning two weeks from Miami. Prices as found on December 24, 2026.",
       "sample_label": "Open Fly the Coop"
     }
   ]
