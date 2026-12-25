@@ -63,7 +63,7 @@ if(TRIP_PRICING_LIVE||/[?&]trip-pricing=1/.test(location.search))document.docume
 </div></section>
 
 <section class="band"><div class="wrap narrow">
- <p class="quietline" style="margin-top:0"><b style="color:var(--ink)">Planning a trip?</b> <span data-trip-pricing="now">Fly the Coop is free to try, and <span data-live="keep">$9</span> keeps it, once.</span><span data-trip-pricing="live">Fly the Coop prices a trip free. Then <span data-live="trip-first">$9</span> your first trip, <span data-live="trip-next">$4</span> each trip after, and <span data-live="trip-place">$1</span> per place past <span data-live="trip-included">4</span>.</span> <a class="more" href="/fly-the-coop">Fly the Coop</a></p>
+ <p class="quietline" style="margin-top:0"><b style="color:var(--ink)">Planning a trip?</b> <span data-trip-pricing="now">Fly the Coop is free to try, and <span data-live="keep">$9</span> keeps it, once.</span><span data-trip-pricing="live">Fly the Coop prices a trip free. Then <span data-live="trip-first">$9</span> plans every day of a stop, or <span data-live="trip-route">$29</span> for a route of four.</span> <a class="more" href="/fly-the-coop">Fly the Coop</a></p>
  <p class="quietline"><b style="color:var(--ink)">Rather build it together?</b> An hour with Michael, <span data-live="studio">$150</span>. <a class="more" href="https://book.stripe.com/8x228t78q6I4fiS9L2bo400" data-live-href="studio" data-cta="studio-hour">Book the hour</a></p>
  <p class="quietline" data-gate="payments"><b style="color:var(--ink)">When your app gets paid,</b> Henway keeps <span data-live="fee">5%</span>. No monthly charge. <a class="more" href="/get-paid">Get paid</a></p>
  <p class="quietline"><b style="color:var(--ink)">Need more for a kept app?</b> $5 adds 1,500 AI answers, or 10 more changes. You pay once. They don't expire.</p>
@@ -105,7 +105,7 @@ if(d.app_ai){set('ai-free',d.app_ai.daily_free);set('ai-paid',d.app_ai.daily_pai
 var ap=d.ai_pack,cp=d.change_pack;if(ap&&ap.enabled){set('ai-pack-price','$'+ap.price);set('ai-pack-n',Number(ap.answers).toLocaleString('en-US'))}if(cp&&cp.enabled){set('change-pack-price','$'+cp.price);set('change-pack-n',cp.changes)}
 if(d.app_payments&&d.app_payments.fee_bps!=null)set('fee',(d.app_payments.fee_bps/100)+'%');
 var s=d.studio_session;if(s){set('studio','$'+s.price);if(s.url)document.querySelectorAll('[data-live-href="studio"]').forEach(function(a){a.href=s.url})}
-var t=d.trip;if(t&&t.enabled){set('trip-first','$'+t.first);set('trip-next','$'+t.next);set('trip-place','$'+t.place);set('trip-included',t.included)}
+var t=d.trip;if(t&&t.enabled){set('trip-first','$'+t.first);set('trip-next','$'+t.next);if(t.route)set('trip-route','$'+t.route);set('trip-place','$'+t.place);set('trip-included',t.included)}
 (d.plans||[]).forEach(function(p){set('m-'+p.id,'$'+p.monthly_price);set('y-'+p.id,'or $'+p.annual_price.toLocaleString('en-US')+' a year')});
 }).catch(function(){})})();
 </script>
