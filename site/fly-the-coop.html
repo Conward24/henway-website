@@ -54,8 +54,7 @@ html.g-payments [data-ungate~=payments],html.g-copies [data-ungate~=copies],html
 .tt-close .doors{margin-top:22px}
 </style>
 <script>
-/* TRIP_PRICING_LIVE: the per-trip prices ($9 first trip, $4 each after, $1 per
-   place past 4) and "Pay for the trip, not the year." Turn on (true) the day the
+/* TRIP_PRICING_LIVE: the per-trip price and "Pay for the trip, not the year." Turn on (true) the day the
    app sells trips. Until then the page shows today's live offer: free to try,
    $9 to keep. Add ?trip-pricing=1 to the URL to preview the new lines. */
 (function(){var TRIP_PRICING_LIVE=true;
@@ -91,7 +90,7 @@ if(TRIP_PRICING_LIVE||/[?&]trip-pricing=1/.test(location.search))document.docume
    <li>Pay for your hotel in the app. Book the rest direct.</li>
   </ul>
  <div style="grid-area:phone">
-  <div class="phone"><div class="scr"><video src="/premier/fly-the-coop-loop-v6.mp4" poster="/premier/fly-the-coop-poster-v4.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Fly the Coop from first look to booked: keeping Lisbon and Seville, the map, two weeks laid out as a route, real prices, a hotel and things to do for each day, picking a room to pay for, then the passport page stamped."></video></div></div>
+  <div class="phone"><div class="scr"><video src="/premier/fly-the-coop-loop-v7.mp4" poster="/premier/fly-the-coop-poster-v4.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Fly the Coop from first look to booked: keeping Lisbon and Seville, the map, two weeks laid out as a route, real prices, a hotel and things to do for each day, picking a room to pay for, then the passport page stamped."></video></div></div>
   <p class="small live-cap">The real app, planning two weeks from Miami. Prices as found on December 24, 2026.</p>
  </div>
 </div></section>
@@ -112,7 +111,7 @@ if(TRIP_PRICING_LIVE||/[?&]trip-pricing=1/.test(location.search))document.docume
  <div>
   <h2 class="h2">It thinks of <em>the rest.</em></h2>
   <ul class="carry-list">
-   <li><b>Say it your way</b><span>Type or say a mood and a budget. Get three that fit.</span></li>
+   <li><b>Say it your way</b><span>Type a mood and a budget. Get three that fit.</span></li>
    <li><b>See it first</b><span>Watch videos of a place before you commit.</span></li>
    <li><b>Hotels or a home</b><span>Compare stays on Booking.com, Airbnb and Vrbo.</span></li>
    <li><b>Your perks</b><span>Fly standby on a pass? The route prices that too.</span></li>
@@ -144,7 +143,7 @@ if(TRIP_PRICING_LIVE||/[?&]trip-pricing=1/.test(location.search))document.docume
   <div><strong class="hl" data-live="trip-first">$9</strong><span>a stop, once</span></div>
   <div><strong data-live="trip-route">$29</strong><span>a route of four stops</span></div>
  </div>
- <p class="small" style="margin-top:18px"><span data-trip-pricing="live">Places, routes and live fares are free. Pay when you want every day planned. </span>No monthly bill. <a href="/pricing">Pricing</a></p>
+ <p class="small" style="margin-top:18px"><span data-trip-pricing="live">Places, routes and live fares are free, and so are full prices for two trips. The second asks for your email. Pay when you want every day planned. </span>No monthly bill. <a href="/pricing">Pricing</a></p>
 </div></section>
 
 <section><div class="wrap narrow">
